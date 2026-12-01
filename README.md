@@ -1,6 +1,6 @@
 # cyz_voice
 
-![Coding Time: not tracked · Lines of Code: 0 · Lines of Comments: 0 · Repo Size: 2 KiB · Views: GitHub Traffic · Release Downloads: no assets · License: Unlicense](repo-metrics.svg)
+![Lines of Code: 0 · Lines of Comments: 0 · Repo Size: 2 KiB · Views: GitHub Traffic · Release Downloads: no assets · License: Unlicense](repo-metrics.svg)
 
 [GitHub Traffic](https://github.com/lolo34dr/cyz_voice/graphs/traffic)
 
